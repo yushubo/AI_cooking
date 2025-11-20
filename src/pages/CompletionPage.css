@@ -1,0 +1,174 @@
+.completion-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.completion-page .page-container {
+  max-width: 600px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  padding: 60px 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.completion-page .celebration-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: bounce 1s ease infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.completion-page h1 {
+  font-size: 2.5rem;
+  margin: 0 0 20px 0;
+  color: #333;
+  font-weight: 700;
+}
+
+.completion-page .completion-message {
+  font-size: 1.2rem;
+  color: #666;
+  margin: 0 0 20px 0;
+}
+
+.completion-page .recipe-name-display {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #667eea;
+  margin: 0 0 30px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8ebff 100%);
+  border-radius: 15px;
+  border: 3px solid #667eea;
+}
+
+.completion-page .encouragement {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+  margin: 0 0 40px 0;
+}
+
+.completion-page .restart-button {
+  width: 100%;
+  padding: 18px 32px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.completion-page .restart-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(72, 187, 120, 0.4);
+}
+
+.completion-page .restart-button:active {
+  transform: translateY(0);
+}
+
+.completion-page .restart-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(72, 187, 120, 0.3);
+}
+
+/* Tablet and below */
+@media (max-width: 768px) {
+  .completion-page {
+    padding: 16px;
+  }
+
+  .completion-page .page-container {
+    padding: 48px 32px;
+  }
+
+  .completion-page .celebration-icon {
+    font-size: 4.5rem;
+  }
+
+  .completion-page h1 {
+    font-size: 2.2rem;
+  }
+
+  .completion-page .recipe-name-display {
+    font-size: 1.7rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .completion-page {
+    padding: 12px;
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .completion-page .page-container {
+    padding: 40px 24px;
+  }
+
+  .completion-page .celebration-icon {
+    font-size: 4rem;
+  }
+
+  .completion-page h1 {
+    font-size: 2rem;
+  }
+
+  .completion-page .completion-message {
+    font-size: 1rem;
+  }
+
+  .completion-page .recipe-name-display {
+    font-size: 1.5rem;
+    padding: 16px;
+  }
+
+  .completion-page .encouragement {
+    font-size: 1rem;
+    margin-bottom: 32px;
+  }
+
+  .completion-page .restart-button {
+    font-size: 16px; /* Prevent zoom on iOS */
+    padding: 16px 24px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 375px) {
+  .completion-page .page-container {
+    padding: 32px 20px;
+  }
+
+  .completion-page .celebration-icon {
+    font-size: 3.5rem;
+  }
+
+  .completion-page h1 {
+    font-size: 1.8rem;
+  }
+
+  .completion-page .recipe-name-display {
+    font-size: 1.3rem;
+    padding: 14px;
+  }
+}

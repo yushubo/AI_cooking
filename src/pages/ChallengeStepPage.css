@@ -1,0 +1,217 @@
+.challenge-step-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.challenge-step-page .page-container {
+  max-width: 600px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.challenge-step-page .header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.challenge-step-page .header h1 {
+  font-size: 2rem;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.challenge-step-page .recipe-name {
+  font-size: 1.2rem;
+  color: #667eea;
+  margin: 0;
+  font-weight: 600;
+}
+
+.challenge-step-page .step-indicator {
+  margin-bottom: 30px;
+}
+
+.challenge-step-page .step-number {
+  display: block;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.challenge-step-page .progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.challenge-step-page .progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.challenge-step-page .step-content {
+  background: #f8f9ff;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.challenge-step-page .step-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.challenge-step-page .step-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #333;
+  margin: 0;
+}
+
+.challenge-step-page .actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.challenge-step-page .next-button {
+  width: 100%;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.challenge-step-page .next-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.challenge-step-page .next-button:active {
+  transform: translateY(0);
+}
+
+.challenge-step-page .next-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+}
+
+.challenge-step-page .exit-button {
+  width: 100%;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #666;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.challenge-step-page .exit-button:hover {
+  border-color: #667eea;
+  color: #667eea;
+  background-color: #f8f9ff;
+}
+
+.challenge-step-page .exit-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Tablet and below */
+@media (max-width: 768px) {
+  .challenge-step-page {
+    padding: 16px;
+  }
+
+  .challenge-step-page .page-container {
+    padding: 32px 24px;
+  }
+
+  .challenge-step-page .header h1 {
+    font-size: 1.6rem;
+  }
+
+  .challenge-step-page .recipe-name {
+    font-size: 1rem;
+  }
+
+  .challenge-step-page .step-text {
+    font-size: 1.1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .challenge-step-page {
+    padding: 12px;
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .challenge-step-page .page-container {
+    padding: 24px 20px;
+  }
+
+  .challenge-step-page .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .challenge-step-page .recipe-name {
+    font-size: 0.95rem;
+  }
+
+  .challenge-step-page .step-content {
+    padding: 24px 20px;
+  }
+
+  .challenge-step-page .step-icon {
+    font-size: 2.5rem;
+  }
+
+  .challenge-step-page .step-text {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .challenge-step-page .next-button,
+  .challenge-step-page .exit-button {
+    font-size: 16px; /* Prevent zoom on iOS */
+    padding: 14px 24px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 375px) {
+  .challenge-step-page .page-container {
+    padding: 20px 16px;
+  }
+
+  .challenge-step-page .header h1 {
+    font-size: 1.3rem;
+  }
+
+  .challenge-step-page .step-content {
+    padding: 20px 16px;
+  }
+}
